@@ -48,13 +48,9 @@ exit
 
 apt update
 apt upgrade -y
-pkg install ruby -y 
-gem install toilet -y 
-pkg install lolcat
-pkg install figlet
-apt install git php openssh curl -y
-pkg install python2 -y 
-pkg install nano php -y
+# Install packages via apt where available
+apt install -y ruby toilet lolcat figlet git php openssh curl python2 nano
+# Avoid using gem to install "toilet"; it's a Debian package
 pip2 install mechanize
 pip2 install --upgrade pip
 
