@@ -171,7 +171,7 @@ python2 botkomena.py
 
 08) clear
 toilet -f standard " TECH " -F gay
-https://github.com/rixon-cochi/basic-pkg
+git clone https://github.com/rixon-cochi/basic-pkg
 cd basic-pkg
 bash basic.sh
 
@@ -228,8 +228,8 @@ python2 firecrack.py
 12) clear
 toilet -f standard " TECH " -F gay
 git clone https://github.com/rixon-cochi/Evil-eye
-Cd Evil-eye
-Chmod +x *
+cd Evil-eye
+chmod +x *
 bash requirement.sh
 bash Evil-l.sh
 
@@ -284,6 +284,3 @@ exit
 *) echo "sorry, the  option you looking is not found" | lolcat
 esac
 done
-done
-
-=================="
